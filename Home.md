@@ -14,12 +14,9 @@ The result is a stupid-fast, fully-static website, with the live-updating and co
 This wiki is a work in progress, with the goal to provide the following resources:
 
 * Installation & setup
-* Plugging in your content source
+  * Plugging in your content source
+  * Content manifestation
 * Configuring your pipeline
-* Static routes
-* Dynamic routes
-* Middleware
-* Content manifestation
 * Unit testing
 * Submitting issues, ideas, & requests
 
